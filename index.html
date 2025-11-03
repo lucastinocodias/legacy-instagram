@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LEGACY CLUB — Atendimento</title>
+<meta name="theme-color" content="#0b0b0b">
+<style>
+:root{
+  --bg:#0a0a0a; --text:#efe7c9;
+  --gold1:#e2cf93; --gold2:#cdb67a;
+}
+*{box-sizing:border-box}
+html,body{
+  height:100%; margin:0; color:var(--text);
+  background:
+    radial-gradient(1200px 900px at 50% -20%, #141414, transparent 70%),
+    radial-gradient(1000px 800px at 50% 120%, #0f0f0f, transparent 70%),
+    var(--bg);
+  font-family: ui-serif, Georgia, "Times New Roman", serif;
+  -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale;
+}
+.wrap{min-height:100%; display:grid; place-items:center; padding:56px 20px}
+.panel{
+  width:min(720px, 100%);
+  background: linear-gradient(180deg, rgba(255,255,255,.02), rgba(255,255,255,.01));
+  border: 1px solid rgba(205,182,122,.25);
+  border-radius: 28px;
+  box-shadow: 0 24px 70px rgba(0,0,0,.55);
+  padding: 36px 24px;
+  position: relative; overflow: hidden;
+}
+header{display:grid; place-items:center; row-gap:18px; margin-bottom:10px; text-align:center}
+.badge{
+  width:132px; aspect-ratio:1/1; border-radius:50%;
+  display:grid; place-items:center; overflow:hidden; position:relative;
+  background: radial-gradient(70% 70% at 50% 35%, rgba(255,255,255,.06), transparent);
+  box-shadow: 0 2px 10px rgba(0,0,0,.5);
+}
+.badge::after{
+  content:""; position:absolute; inset:0; border-radius:50%;
+  border:1px solid rgba(205,182,122,.38);
+  box-shadow: inset 0 0 0 1px rgba(255,255,255,.05), 0 0 0 6px rgba(205,182,122,.08);
+}
+h1{
+  margin:0; font-size:36px; letter-spacing:.5px; text-transform:uppercase;
+  background: linear-gradient(180deg, var(--gold1), var(--gold2) 60%, #bda76a 100%);
+  -webkit-background-clip:text; background-clip:text; color:transparent;
+}
+.sub{font-size:15px; opacity:.92}
+.divider{
+  height:1px; margin:16px auto 22px; width:min(520px,82%);
+  background: linear-gradient(90deg, transparent, rgba(205,182,122,.35), transparent);
+  border-radius:50%;
+}
+.btn{
+  display:grid; grid-template-columns:56px 1fr 18px; gap:16px; align-items:center;
+  text-decoration:none; color:var(--text);
+  padding:18px 22px; border-radius:999px;
+  background: linear-gradient(180deg, rgba(255,255,255,.03), rgba(255,255,255,.015));
+  border:1px solid rgba(205,182,122,.32);
+  box-shadow:0 12px 34px rgba(0,0,0,.5);
+}
+.ico{
+  height:56px; width:56px; display:grid; place-items:center; border-radius:50%;
+  border:1px solid rgba(205,182,122,.35);
+  background: radial-gradient(100% 100% at 50% 30%, #141414, #0b0b0b);
+}
+.ico svg{width:26px; height:26px; display:block}
+.foot{margin-top:18px; text-align:center; font-size:12px; color:#d8cda8}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute"><defs>
+  <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#e2cf93"/><stop offset="100%" stop-color="#cdb67a"/>
+  </linearGradient>
+</defs></svg>
+
+<main class="wrap">
+  <section class="panel" role="region" aria-label="Legacy Club">
+    <header>
+      <!-- Brasão LC em SVG (dourado) perfeitamente centralizado -->
+      <div class="badge" aria-hidden="true">
+        <svg viewBox="0 0 200 200" role="img" aria-label="Monograma Legacy Club" style="width:92%;height:92%;display:block;margin:auto">
+          <defs>
+            <linearGradient id="crestGold" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#e2cf93"/><stop offset="100%" stop-color="#cdb67a"/>
+            </linearGradient>
+          </defs>
+          <!-- Círculo duplo -->
+          <circle cx="100" cy="100" r="90" fill="none" stroke="url(#crestGold)" stroke-width="5"/>
+          <circle cx="100" cy="100" r="76" fill="none" stroke="url(#crestGold)" stroke-width="2"/>
+          <!-- Letras LC -->
+          <g fill="url(#crestGold)" font-family="Times New Roman, Georgia, serif" font-weight="700">
+            <text x="62" y="120" font-size="82" letter-spacing="2">L</text>
+            <text x="102" y="120" font-size="82" letter-spacing="1">C</text>
+          </g>
+        </svg>
+      </div>
+      <h1>LEGACY CLUB</h1>
+      <div class="sub">⚜︎ Atendimento Oficial</div>
+    </header>
+
+    <div class="divider" aria-hidden="true"></div>
+
+    <!-- ÚNICO botão: WhatsApp com mensagem do Instagram -->
+    <a class="btn" href="https://wa.me/5522998890434?text=Ol%C3%A1!%20Vim%20pelo%20Instagram%20da%20Legacy%20Club%20e%20quero%20atendimento." target="_blank" rel="noopener" aria-label="WhatsApp — Fale conosco">
+      <div class="ico" aria-hidden="true">
+        <svg viewBox="0 0 512 512" role="img">
+          <path fill="url(#gold)" d="M256 48C141 48 48 141 48 256c0 40 11 79 32 113l-21 77c-3 12 7 22 19 19l77-21c34 21 73 32 113 32 115 0 208-93 208-208S371 48 256 48zm0 372c-35 0-69-10-98-29a16 16 0 0 0-12-2l-47 13 13-47a16 16 0 0 0-2-12 175 175 0 0 1-29-98c0-96 79-175 175-175s175 79 175 175-79 175-175 175zm103-104c-5 15-30 28-41 29-11 1-26 1-67-21-56-30-92-88-95-92-3-4-23-30-23-57s14-38 19-43c5-5 11-6 14-6h10c3 0 8-1 12 9 5 12 17 41 18 44s3 7 0 11-4 7-8 11c-3 3-7 7-3 13 4 6 18 30 40 49 27 24 49 31 56 34 6 2 11 2 15-2 5-5 17-18 21-24s9-5 15-3c6 2 38 18 44 21s10 5 12 8c2 4 2 20-3 35z"/>
+        </svg>
+      </div>
+      <span>Fale Conosco</span>
+      <div>›</div>
+    </a>
+
+    <p class="foot">© Legacy Club — Todos os direitos reservados</p>
+  </section>
+</main>
+</body>
+</html>
